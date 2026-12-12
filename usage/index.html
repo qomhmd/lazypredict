@@ -1383,9 +1383,9 @@ and foundation models with a single call:</p>
 </tr>
 <tr>
 <td><code>custom_metric</code></td>
-<td>callable</td>
+<td>callable or sequence</td>
 <td>None</td>
-<td>Extra metric <code>f(y_true, y_pred)</code></td>
+<td>Extra metric(s) <code>f(y_true, y_pred)</code>; classifiers/regressors accept a callable or sequence, while the forecaster accepts one callable. CV adds <code>&lt;metric name&gt; CV Mean</code> and <code>&lt;metric name&gt; CV Std</code> for each metric.</td>
 </tr>
 <tr>
 <td><code>predictions</code></td>
